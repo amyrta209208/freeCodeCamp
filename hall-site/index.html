@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand Name | Self-service car halls 24/7</title>
+<meta name="description" content="Book your own car hall by the hour: lift halls, wash halls, pit and drive-through halls. Pay by card or FLEX pass and get the door code by email.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Brand<span>Name</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#halls">Halls</a>
+      <a href="#prices">Prices &amp; passes</a>
+      <a href="#equipment">Equipment</a>
+      <a href="#locations">Locations</a>
+      <a href="#first-time">First time</a>
+      <a href="#help">Help</a>
+    </nav>
+    <div class="top-actions">
+      <a class="btn ghost login" href="#login">Log in</a>
+      <button class="btn" data-book>Book now</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="rating"><span class="stars" aria-hidden="true">★★★★½</span> 4.5 from 864+ reviews</div>
+      <h1>Your own car hall, by the hour</h1>
+      <p class="lead">Lift, wash, pit and drive-through halls with professional tools. Book online, pay by card or FLEX pass, and get your door code by email.</p>
+      <form class="quick" id="quickBook">
+        <div><label for="qType">Hall type</label>
+          <select id="qType">
+            <option>Lift hall (3500 kg)</option><option>Wash hall</option><option>Pit / jack hall</option><option>Drive-through hall</option>
+          </select></div>
+        <div><label for="qLoc">Location</label>
+          <select id="qLoc"><option>Location A</option><option>Location B</option><option>Location C</option></select></div>
+        <div><label for="qDate">Date</label><input id="qDate" type="date"></div>
+        <button class="btn" type="submit">Find a time</button>
+      </form>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E2A6B"/><stop offset="1" stop-color="#191970"/></linearGradient>
+          <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FD8D8" stop-opacity=".55"/><stop offset="1" stop-color="#7FD8D8" stop-opacity="0"/></linearGradient>
+        </defs>
+        <rect width="500" height="400" fill="url(#sky)"/>
+        <path d="M40 120 L250 50 L460 120 V360 H40 Z" fill="#2E2A6B" stroke="#C8D6E8" stroke-opacity=".35" stroke-width="2"/>
+        <rect x="95" y="150" width="310" height="210" fill="#12124f"/>
+        <g fill="#C8D6E8" opacity=".85">
+          <rect x="95" y="150" width="310" height="10"/><rect x="95" y="164" width="310" height="10"/><rect x="95" y="178" width="310" height="10"/>
+        </g>
+        <path d="M120 190 H380 L420 360 H80 Z" fill="url(#glow)"/>
+        <rect x="140" y="270" width="12" height="90" fill="#6A5ACD"/><rect x="348" y="270" width="12" height="90" fill="#6A5ACD"/>
+        <rect x="130" y="262" width="240" height="10" rx="3" fill="#6A5ACD"/>
+        <path d="M160 262 C165 232 190 222 215 220 L285 220 C310 220 330 236 345 262 Z" fill="#2A7F8A"/>
+        <path d="M200 228 L222 228 L222 250 L185 250 C188 240 192 232 200 228 Z M232 228 L282 228 C300 230 312 240 318 250 L232 250 Z" fill="#7FD8D8" opacity=".7"/>
+        <circle cx="200" cy="262" r="16" fill="#191970" stroke="#C8D6E8" stroke-width="4"/>
+        <circle cx="305" cy="262" r="16" fill="#191970" stroke="#C8D6E8" stroke-width="4"/>
+        <rect x="200" y="96" width="100" height="30" rx="4" fill="#191970" stroke="#7FD8D8" stroke-width="2"/>
+        <text x="250" y="117" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-weight="700" font-size="18" fill="#7FD8D8">OPEN 24/7</text>
+        <rect x="0" y="360" width="500" height="40" fill="#12124f"/>
+        <g fill="#C8A2C8"><rect x="60" y="376" width="40" height="5"/><rect x="160" y="376" width="40" height="5"/><rect x="260" y="376" width="40" height="5"/><rect x="360" y="376" width="40" height="5"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="alt" id="how">
+  <div class="wrap">
+    <div class="section-head"><h2>How it works</h2><p class="muted">From booking to an open door in a few minutes, any time of day.</p></div>
+    <ol class="steps">
+      <li><h3>Pick a hall</h3><p class="muted">Choose the hall type and the location closest to you.</p></li>
+      <li><h3>Pick a time</h3><p class="muted">See free slots live and book the hours you need.</p></li>
+      <li><h3>Pay</h3><p class="muted">Pay by card, or use your FLEX pass.</p></li>
+      <li><h3>Get your code</h3><p class="muted">The door code arrives by email. Open the door and start working.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- HALLS -->
+<section id="halls">
+  <div class="wrap">
+    <div class="section-head"><h2>Halls</h2><p class="muted">Four hall types for repairs, servicing and washing.</p></div>
+    <div class="grid">
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V9m16 11V9M3 9h18M8 9V6h8v3"/></svg></div>
+        <h3>Lift hall</h3>
+        <ul><li>Scissor lift, 3500 kg</li><li>Full tool set</li><li>Tyres, brakes, servicing</li></ul>
+        <p class="price">from 00 € <small>/ hour</small></p>
+        <button class="btn" data-book="Lift hall (3500 kg)">Book a lift hall</button>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg></div>
+        <h3>Wash hall</h3>
+        <ul><li>Pressure washer and foam</li><li>Brushes and dryer</li><li>Heated all year</li></ul>
+        <p class="price">from 00 € <small>/ hour</small></p>
+        <button class="btn" data-book="Wash hall">Book a wash hall</button>
+      </article>
+      <article class="card">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 8h18M5 8v4h14V8M9 12v8h6v-8"/></svg></div>
+        <h3>Pit or jack hall</h3>
+        <ul><li>Work pit or floor jack</li><li>Oil changes, exhausts</li><li>Hand tools included</li></ul>
+        <p class="price">from 00 € <small>/ hour</small></p>
+        <button class="btn" data-book="Pit / jack hall">Book a pit hall</button>
+      </article>
+      <article class="card">
+        <span class="tag">Only one</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M2 12h20M16 6l6 6-6 6M3 6v12"/></svg></div>
+        <h3>Drive-through hall</h3>
+        <ul><li>Doors at both ends</li><li>Vans and trailers fit</li><li>No reversing out</li></ul>
+        <p class="price">from 00 € <small>/ hour</small></p>
+        <button class="btn" data-book="Drive-through hall">Book drive-through</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES + FLEX -->
+<section class="alt" id="prices">
+  <div class="wrap">
+    <div class="section-head"><h2>Prices</h2><p class="muted">Pay per visit, or save with the FLEX pass.</p></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Hall</th><th>What's included</th><th class="num">Per hour</th></tr></thead>
+        <tbody>
+          <tr><td>Lift hall (3500 kg)</td><td>Lift, tools, compressor</td><td class="num">00 €</td></tr>
+          <tr><td>Wash hall</td><td>Pressure washer, foam, brushes, dryer</td><td class="num">00 €</td></tr>
+          <tr><td>Pit or jack hall</td><td>Pit or jack, hand tools</td><td class="num">00 €</td></tr>
+          <tr><td>Drive-through hall</td><td>Full equipment, long vehicles</td><td class="num">00 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="flex-pass" id="passes">
+      <div>
+        <span class="tag">FLEX pass</span>
+        <p class="big">100 € <small style="font-size:24px">/ month</small></p>
+        <p>A monthly subscription for people who visit often. Cancel any time.</p>
+        <a class="btn teal" href="#login">Get the FLEX pass</a>
+      </div>
+      <ul>
+        <li>Pay for bookings with your pass</li>
+        <li>Manage it under your customer account</li>
+        <li>Pass terms go here</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPMENT -->
+<section id="equipment">
+  <div class="wrap">
+    <div class="section-head"><h2>Equipment</h2><p class="muted">Everything you need is already in the hall.</p></div>
+    <div class="chips">
+      <span class="chip">Scissor lifts</span><span class="chip">Pressure washer</span><span class="chip">Foam sprayer</span>
+      <span class="chip">Brushes</span><span class="chip">Dryer</span><span class="chip">Hand tools</span><span class="chip">Sockets</span>
+      <span class="chip">Torque wrench</span><span class="chip">Impact wrench</span><span class="chip">Compressor</span><span class="chip">Heated wash space</span>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="alt" id="locations">
+  <div class="wrap">
+    <div class="section-head"><h2>Locations</h2><p class="muted">Each hall has its own page with directions and entrance photos.</p></div>
+    <div class="grid">
+      <article class="card"><h3>Location A</h3><p class="muted">Example Street 1, 00000 City<br>Lift, wash, pit</p><a class="btn ghost" href="location.html">Directions</a></article>
+      <article class="card"><h3>Location B</h3><p class="muted">Example Street 2, 00000 City<br>Lift, wash</p><a class="btn ghost" href="location.html">Directions</a></article>
+      <article class="card"><h3>Location C</h3><p class="muted">Example Street 3, 00000 City<br>Drive-through, wash</p><a class="btn ghost" href="location.html">Directions</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- FIRST TIME -->
+<section id="first-time">
+  <div class="wrap split">
+    <div class="video">
+      <button aria-label="Play the 3-minute first-timer video"><svg viewBox="0 0 24 24" width="30" height="30" fill="#F4F6FA"><path d="M8 5v14l11-7z"/></svg></button>
+    </div>
+    <div>
+      <h2>First time here?</h2>
+      <p class="muted">Watch the 3-minute video on how a visit works, then take a short quiz. Pass it and you get a <span class="code">15 €</span> discount code for your first booking.</p>
+      <button class="btn" id="quizBtn">Take the quiz</button>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="alt" id="reviews">
+  <div class="wrap">
+    <div class="score"><b>4.5</b><div><div class="stars" style="font-size:24px" aria-hidden="true">★★★★½</div><p class="muted">from 864+ customer reviews</p></div></div>
+    <p class="muted">Live reviews from your review source (for example Google) will be shown here.</p>
+    <a class="btn ghost" href="#">Read all reviews</a>
+  </div>
+</section>
+
+<!-- HELP -->
+<section id="help">
+  <div class="wrap split" style="align-items:start">
+    <div>
+      <h2>Help</h2>
+      <p class="muted">Answers, hall rules and how-to guides.</p>
+      <p><a href="#">Hall rules</a> · <a href="#">How-to guides</a> · <a href="#">Terms</a> · <a href="#">Privacy</a></p>
+    </div>
+    <div>
+      <details><summary>How do I get into the hall?</summary><p>After you pay, a door code is sent to your email. It works only during your booked time.</p></details>
+      <details><summary>Can I pay with the FLEX pass?</summary><p>Yes. Log in and choose the pass at checkout.</p></details>
+      <details><summary>What if I need more time?</summary><p>Answer goes here.</p></details>
+      <details><summary>Can I cancel a booking?</summary><p>Cancellation rules go here.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- EXTRAS -->
+<section class="alt extras" id="extras">
+  <div class="wrap">
+    <div class="section-head"><h2>More from us</h2></div>
+    <div class="grid">
+      <article class="card"><span class="tag">December</span><h3>Advent calendar</h3><p class="muted">A new offer opens every day in December.</p></article>
+      <article class="card"><h3>Fundraising for sports clubs</h3><p class="muted">Clubs raise money by selling hall time to members.</p></article>
+      <article class="card" id="login"><h3>Customer login</h3><p class="muted">Your bookings, receipts, door codes and FLEX pass.</p><a class="btn ghost" href="#">Log in</a></article>
+      <article class="card"><h3>Sister services</h3><p class="muted">Sister service 1<br>Sister service 2</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap split">
+    <div><h2>Contact us</h2><p class="muted">We usually answer within a day. WhatsApp is fastest.</p><button class="btn" data-book>Book a hall</button></div>
+    <ul class="contact-list">
+      <li><a href="mailto:info@example.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@example.com</a></li>
+      <li><a href="#"><svg viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 9 19z"/></svg>WhatsApp: +000 000 000 000</a></li>
+      <li><a href="#"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>Facebook: @brandname</a></li>
+      <li><a href="#"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram: @brandname</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="logo" href="#">Brand<span>Name</span></a><p>Self-service car halls, open 24/7.</p></div>
+      <div><h4>Halls</h4><ul><li><a href="#halls">Hall types</a></li><li><a href="#prices">Prices</a></li><li><a href="#passes">FLEX pass</a></li><li><a href="#locations">Locations</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#help">FAQ</a></li><li><a href="#">Rules</a></li><li><a href="#">How-to guides</a></li><li><a href="#first-time">First time</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#contact">Contact</a></li><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li><li><a href="#extras">Sister services</a></li></ul></div>
+    </div>
+    <p class="placeholder-note">Placeholder content: brand name, prices, addresses and contact details are examples to replace.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar"><button class="btn" data-book>Book now</button><a class="btn teal" href="#contact">WhatsApp</a></div>
+
+<!-- Booking demo (no real payment) -->
+<dialog id="booking" aria-labelledby="bookTitle">
+  <form method="dialog" id="bookForm">
+    <div id="bookStep">
+      <h3 id="bookTitle">Book a hall</h3>
+      <label for="bType">Hall type</label>
+      <select id="bType"><option>Lift hall (3500 kg)</option><option>Wash hall</option><option>Pit / jack hall</option><option>Drive-through hall</option></select>
+      <label for="bDate" style="margin-top:12px">Date</label>
+      <input id="bDate" type="date">
+      <p style="margin:14px 0 0" class="muted">Free times</p>
+      <div class="slots" id="slots"></div>
+      <p class="muted" style="margin:0">Pay with</p>
+      <div class="pay">
+        <label><input type="radio" name="pay" value="card" checked> Card</label>
+        <label><input type="radio" name="pay" value="pass"> FLEX pass</label>
+      </div>
+      <div class="dialog-actions">
+        <button class="btn ghost" value="cancel" formnovalidate>Cancel</button>
+        <button class="btn" id="confirm" type="button" disabled>Pay and book</button>
+      </div>
+    </div>
+    <div id="doneStep" class="done" hidden>
+      <h3>Booking confirmed</h3>
+      <p class="muted" id="doneText"></p>
+      <p class="code-big" id="doorCode"></p>
+      <p class="muted">Demo only: the real code is sent by email.</p>
+      <div class="dialog-actions" style="justify-content:center"><button class="btn" value="close">Done</button></div>
+    </div>
+  </form>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
